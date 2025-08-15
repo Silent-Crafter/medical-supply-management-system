@@ -1,0 +1,56 @@
+/* Bootstrap overrides */
+header.masthead::before {
+    content: "";
+    opacity: 0.8;
+}
+
+/* custom css */
+li.list-inline-item>a>span {
+    color: rgb(33, 37, 41);
+}
+
+#logBtn, #regBtn {
+    background-color: #427D9D;
+}
+
+#logBtn:hover, #regBtn:hover {
+    background-color: #164863;
+}
+
+.cform-input {
+    border: none;
+    border-bottom: 3px solid #999 ;
+    background-color: #ddd;
+    width: 80%;
+    padding: 10px 20px;
+    font-size: 18px;
+}
+
+.cform-input:valid {
+    border: none;
+    border-bottom: 3px solid #1a1a1a ;
+}
+
+.cform-input:focus {
+    outline: none;
+}
+
+.form-label {
+    font-size: 21px;
+}
+
+.btn-primary {
+    font-size: 19px;
+    color: white;
+    background-color: #202020;
+}
+
+.btn-primary:hover {
+    background-color: #101010;
+}
+
+@media screen and (min-width: 968px) {
+    .cform-input {
+        width: 40%;
+    }  
+}
